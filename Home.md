@@ -34,3 +34,5 @@ To enable a new module to populate a section in MyPlanner, you must create the f
    * get_myplanner_dialog
       * return a rendered template (`render_to_string`)
       * *WARNING*: this will be inserted using `{{ | safe }}`, so be sure to sanitize any user-input prior to rendering!!!
+* Add any URL redirection needed to `madrona-portal`'s `urls.py`
+   * This is a great opportunity to identify a process to automatically detect and implement this as needed. 
